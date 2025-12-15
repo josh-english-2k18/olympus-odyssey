@@ -1,0 +1,7 @@
+{
+  "name": "Olympus Odyssey",
+  "description": "A text-based Multi-User Dungeon (MUD) game inspired by ancient Greek mythology. Explore an infinite, procedurally generated world powered by AI, where new locations, quests, and enemies are created on-the-fly.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
